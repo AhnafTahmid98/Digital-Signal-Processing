@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+*.mexmaca64
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
