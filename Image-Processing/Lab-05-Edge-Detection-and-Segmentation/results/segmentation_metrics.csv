@@ -1,0 +1,90 @@
+Experiment,Method,Metric,Value,Unit
+Input,Peppers,Rows,384,px
+Input,Peppers,Columns,512,px
+Input,Peppers,Pixel count,196608,px
+Input,Peppers,Minimum,0.0313725490196078,intensity
+Input,Peppers,Maximum,1,intensity
+Input,Peppers,Mean,0.320232855104933,intensity
+Input,Peppers,Sample SD,0.182645623374343,intensity
+Threshold,Sobel,Automatic,0.0615155539567505,response
+Threshold,Prewitt,Automatic,0.0603921259563103,response
+Threshold,Canny,Low,0.05,normalized
+Threshold,Canny,High,0.2,normalized
+Threshold,LoG,Automatic,0.00258238131161277,response
+Photograph,Sobel,Edge count,4757,px
+Photograph,Sobel,Edge density,2.41953531901042,percent
+Photograph,Sobel,Edge components (8-connected),336,regions
+Photograph,Prewitt,Edge count,4740,px
+Photograph,Prewitt,Edge density,2.410888671875,percent
+Photograph,Prewitt,Edge components (8-connected),336,regions
+Photograph,Canny,Edge count,6821,px
+Photograph,Canny,Edge density,3.46934000651042,percent
+Photograph,Canny,Edge components (8-connected),89,regions
+Photograph,LoG,Edge count,8386,px
+Photograph,LoG,Edge density,4.26534016927083,percent
+Photograph,LoG,Edge components (8-connected),622,regions
+Overlap,Sobel / Prewitt,Intersection,4497,px
+Overlap,Sobel / Prewitt,Union,5000,px
+Overlap,Sobel / Prewitt,Jaccard,0.8994,ratio
+Synthetic Clean,Sobel,Reference pixels,454,px
+Synthetic Clean,Sobel,Detected pixels,457,px
+Synthetic Clean,Sobel,One-to-one matches,454,px
+Synthetic Clean,Sobel,Precision,0.993435448577681,ratio
+Synthetic Clean,Sobel,Recall,1,ratio
+Synthetic Clean,Sobel,F1,0.996706915477497,ratio
+Synthetic Clean,Prewitt,Reference pixels,454,px
+Synthetic Clean,Prewitt,Detected pixels,451,px
+Synthetic Clean,Prewitt,One-to-one matches,450,px
+Synthetic Clean,Prewitt,Precision,0.997782705099778,ratio
+Synthetic Clean,Prewitt,Recall,0.991189427312775,ratio
+Synthetic Clean,Prewitt,F1,0.994475138121547,ratio
+Synthetic Clean,Canny,Reference pixels,454,px
+Synthetic Clean,Canny,Detected pixels,752,px
+Synthetic Clean,Canny,One-to-one matches,454,px
+Synthetic Clean,Canny,Precision,0.603723404255319,ratio
+Synthetic Clean,Canny,Recall,1,ratio
+Synthetic Clean,Canny,F1,0.752902155887231,ratio
+Synthetic Clean,LoG,Reference pixels,454,px
+Synthetic Clean,LoG,Detected pixels,454,px
+Synthetic Clean,LoG,One-to-one matches,454,px
+Synthetic Clean,LoG,Precision,1,ratio
+Synthetic Clean,LoG,Recall,1,ratio
+Synthetic Clean,LoG,F1,1,ratio
+Synthetic Noisy,Sobel,Reference pixels,454,px
+Synthetic Noisy,Sobel,Detected pixels,461,px
+Synthetic Noisy,Sobel,One-to-one matches,454,px
+Synthetic Noisy,Sobel,Precision,0.984815618221258,ratio
+Synthetic Noisy,Sobel,Recall,1,ratio
+Synthetic Noisy,Sobel,F1,0.992349726775956,ratio
+Synthetic Noisy,Prewitt,Reference pixels,454,px
+Synthetic Noisy,Prewitt,Detected pixels,455,px
+Synthetic Noisy,Prewitt,One-to-one matches,450,px
+Synthetic Noisy,Prewitt,Precision,0.989010989010989,ratio
+Synthetic Noisy,Prewitt,Recall,0.991189427312775,ratio
+Synthetic Noisy,Prewitt,F1,0.99009900990099,ratio
+Synthetic Noisy,Canny,Reference pixels,454,px
+Synthetic Noisy,Canny,Detected pixels,511,px
+Synthetic Noisy,Canny,One-to-one matches,454,px
+Synthetic Noisy,Canny,Precision,0.888454011741683,ratio
+Synthetic Noisy,Canny,Recall,1,ratio
+Synthetic Noisy,Canny,F1,0.940932642487047,ratio
+Synthetic Noisy,LoG,Reference pixels,454,px
+Synthetic Noisy,LoG,Detected pixels,814,px
+Synthetic Noisy,LoG,One-to-one matches,454,px
+Synthetic Noisy,LoG,Precision,0.557739557739558,ratio
+Synthetic Noisy,LoG,Recall,1,ratio
+Synthetic Noisy,LoG,F1,0.71608832807571,ratio
+Segmentation,Otsu,Normalized threshold,0.396078431372549,intensity
+Segmentation,Otsu,Threshold on 0-255 scale,101,gray level
+Segmentation,Otsu,Foreground,53972,px
+Segmentation,Otsu,Background,142636,px
+Segmentation,Otsu,Foreground fraction,27.4515787760417,percent
+Segmentation,Otsu,Background fraction,72.5484212239583,percent
+Regions,Otsu mask,4-connected,144,regions
+Regions,Otsu mask,8-connected,89,regions
+Regions,Otsu mask,Sum of areas,53972,px
+Regions,Otsu mask,Smallest area,1,px
+Regions,Otsu mask,Largest area,19430,px
+Regions,Otsu mask,Mean area,606.426966292135,px
+Regions,Otsu mask,Median area,3,px
+Regions,Otsu mask,Single-pixel regions,29,regions
