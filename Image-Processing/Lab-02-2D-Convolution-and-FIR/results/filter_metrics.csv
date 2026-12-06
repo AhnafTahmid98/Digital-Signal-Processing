@@ -1,0 +1,85 @@
+Experiment,Method,Metric,Value,Unit
+Image,Reference,Rows,384,px
+Image,Reference,Columns,512,px
+Image,Reference,Source channels,3,channels
+Image,Reference,Pixels,196608,px
+Image,Reference,Minimum,0.0313725490196078,intensity
+Image,Reference,Maximum,1,intensity
+Impulse,3x3 average,Kernel sum,1,gain
+Impulse,3x3 average,Nonzero samples,9,count
+Impulse,3x3 average,Max tap error,0,coefficient
+Impulse,3x3 average,Max kernel mismatch,0,coefficient
+Image statistics,Original,Mean,0.320232855104933,intensity
+Image statistics,Original,Sample SD,0.182645623374343,intensity
+Image statistics,Original,RMSE vs original,0,intensity
+Image statistics,Original,Gradient energy,0.00153609607716097,intensity^2/px^2
+Image statistics,Box 3 x 3,Mean,0.320232855104933,intensity
+Image statistics,Box 3 x 3,Sample SD,0.180583138552235,intensity
+Image statistics,Box 3 x 3,RMSE vs original,0.0135805669960026,intensity
+Image statistics,Box 3 x 3,Gradient energy,0.000717841895195945,intensity^2/px^2
+Low-pass,Box 3 x 3,Kernel sum,1,gain
+Image statistics,Box 7 x 7,Mean,0.320228839012819,intensity
+Image statistics,Box 7 x 7,Sample SD,0.17604719507112,intensity
+Image statistics,Box 7 x 7,RMSE vs original,0.0296272331532668,intensity
+Image statistics,Box 7 x 7,Gradient energy,0.000326955688072572,intensity^2/px^2
+Low-pass,Box 7 x 7,Kernel sum,1,gain
+Image statistics,Gaussian 7 x 7,Mean,0.320232148063036,intensity
+Image statistics,Gaussian 7 x 7,Sample SD,0.17930770713932,intensity
+Image statistics,Gaussian 7 x 7,RMSE vs original,0.0174780252206355,intensity
+Image statistics,Gaussian 7 x 7,Gradient energy,0.000549258689809745,intensity^2/px^2
+Low-pass,Gaussian 7 x 7,Kernel sum,1,gain
+Separability,Measured,Max absolute error,4.44089209850063e-16,intensity
+Separability,Measured,RMSE,4.88363907283559e-17,intensity
+Separability,Theoretical,Direct products,49,multiplications/pixel
+Separability,Theoretical,Separable products,14,multiplications/pixel
+Separability,Theoretical,Reduction,71.4285714285714,percent
+Separability,Theoretical,Count ratio,3.5,ratio
+Frequency response,Box 3 x 3,DC gain,1,gain
+Frequency response,Box 7 x 7,DC gain,1,gain
+Frequency response,Gaussian 7 x 7,DC gain,1,gain
+Image statistics,Sharpened,Mean,0.320169097561706,intensity
+Image statistics,Sharpened,Sample SD,0.187288506150877,intensity
+Image statistics,Sharpened,RMSE vs original,0.0170618641222461,intensity
+Image statistics,Sharpened,Gradient energy,0.00369168543729408,intensity^2/px^2
+Unsharp,Signed mask,Minimum,-0.312428271894846,intensity
+Unsharp,Signed mask,Maximum,0.357229369976514,intensity
+Unsharp,Signed mask,Mean,7.07041896261571e-07,intensity
+Unsharp,Signed mask,Sample SD,0.0174780696554207,intensity
+Unsharp,Output,Minimum,0,intensity
+Unsharp,Output,Maximum,1,intensity
+Unsharp,Output,Below zero before clamp,0.0188191731770833,percent
+Unsharp,Output,Above one before clamp,0.314839680989583,percent
+Derivative,Gx,Kernel sum,0,gain
+Derivative,Gx,Max constant response,0,response
+Derivative,Gx,Row ramp center,-8,response
+Derivative,Gx,Column ramp center,0,response
+Derivative,Gy,Kernel sum,0,gain
+Derivative,Gy,Max constant response,0,response
+Derivative,Gy,Row ramp center,0,response
+Derivative,Gy,Column ramp center,-8,response
+Derivative,Laplacian,Kernel sum,3.88578058618805e-16,gain
+Derivative,Laplacian,Max constant response,3.88578058618805e-16,response
+Derivative,Laplacian,Row ramp center,1.33226762955019e-15,response
+Derivative,Laplacian,Column ramp center,2.33146835171283e-15,response
+Convolution,Box 3,conv2 vs conv,3.33066907387547e-16,max abs
+Convolution,Box 3,conv2 vs corr,3.33066907387547e-16,max abs
+Convolution,Asymmetric,conv2 vs conv,0,max abs
+Convolution,Asymmetric,conv2 vs corr,1,max abs
+Boundary,Replicate vs Symmetric,Border max,0.0680272108843538,intensity
+Boundary,Replicate vs Symmetric,Border RMSE,0.00407886788808217,intensity
+Boundary,Replicate vs Symmetric,Interior max,0,intensity
+Boundary,Replicate vs Circular,Border max,0.138535414165666,intensity
+Boundary,Replicate vs Circular,Border RMSE,0.0393812812189215,intensity
+Boundary,Replicate vs Circular,Interior max,0,intensity
+Boundary,Replicate vs Zero,Border max,0.239615846338535,intensity
+Boundary,Replicate vs Zero,Border RMSE,0.0714148081379011,intensity
+Boundary,Replicate vs Zero,Interior max,0,intensity
+Boundary,Symmetric vs Circular,Border max,0.141496598639456,intensity
+Boundary,Symmetric vs Circular,Border RMSE,0.0394912198610621,intensity
+Boundary,Symmetric vs Circular,Interior max,0,intensity
+Boundary,Symmetric vs Zero,Border max,0.242577030812325,intensity
+Boundary,Symmetric vs Zero,Border RMSE,0.0716698509995339,intensity
+Boundary,Symmetric vs Zero,Interior max,0,intensity
+Boundary,Circular vs Zero,Border max,0.20688275310124,intensity
+Boundary,Circular vs Zero,Border RMSE,0.0715927939275628,intensity
+Boundary,Circular vs Zero,Interior max,0,intensity
