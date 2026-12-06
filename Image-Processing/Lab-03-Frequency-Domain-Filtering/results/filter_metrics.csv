@@ -1,0 +1,85 @@
+Experiment,Metric,Value,Unit
+Image,Rows,384,px
+Image,Columns,512,px
+Image,Source channels,3,channels
+Image,Pixels,196608,px
+Image,Minimum,0.0313725490196078,intensity
+Image,Maximum,1,intensity
+FFT,DC magnitude,62960.3411764706,intensity sum
+FFT,Input sum,62960.3411764707,intensity sum
+FFT,DC absolute error,9.45874489843845e-11,intensity sum
+FFT,Inverse maximum error,5.55111512312578e-16,intensity
+FFT,Inverse RMSE,1.13695908199485e-16,intensity
+FFT,Spatial energy,26720.66603614,intensity^2
+FFT,Normalized FFT energy,26720.6660361399,intensity^2
+FFT,Parseval relative error,9.53039554298503e-16,ratio
+Masks,Ideal DC,1,gain
+Masks,Gaussian DC,1,gain
+Masks,Ideal pass bins,5025,bins
+Masks,Gaussian at radius 40,0.135335283236613,gain
+Masks,Gaussian minimum,2.57220937264241e-56,gain
+Ideal LP,Maximum imaginary residual,0,intensity
+Gaussian LP,Maximum imaginary residual,0,intensity
+Original,Mean,0.320232855104933,intensity
+Original,Sample SD,0.182645623374343,intensity
+Original,Minimum,0.0313725490196078,intensity
+Original,Maximum,1,intensity
+Original,RMSE vs original,0,intensity
+Original,Gradient energy,0.00153609607716097,intensity^2/px^2
+Original,Spectral energy retained,100,percent
+Original,Below zero,0,percent
+Original,Above one,0,percent
+Ideal LP,Mean,0.320232855104933,intensity
+Ideal LP,Sample SD,0.180158667431984,intensity
+Ideal LP,Minimum,0.0110492060193164,intensity
+Ideal LP,Maximum,1.05278105211025,intensity
+Ideal LP,RMSE vs original,0.0300378710582054,intensity
+Ideal LP,Gradient energy,0.000475809308859538,intensity^2/px^2
+Ideal LP,Spectral energy retained,99.3361159975604,percent
+Ideal LP,Below zero,0,percent
+Ideal LP,Above one,0.27618408203125,percent
+Gaussian LP,Mean,0.320232855104933,intensity
+Gaussian LP,Sample SD,0.170223914558749,intensity
+Gaussian LP,Minimum,0.0460984107072026,intensity
+Gaussian LP,Maximum,0.996440664495095,intensity
+Gaussian LP,RMSE vs original,0.0400287085763784,intensity
+Gaussian LP,Gradient energy,0.000198727913269827,intensity^2/px^2
+Gaussian LP,Spectral energy retained,96.7748701078698,percent
+Gaussian LP,Below zero,0,percent
+Gaussian LP,Above one,0,percent
+Ideal step,Overshoot,0.0904618656438863,intensity
+Ideal step,Undershoot,0.0904618656438865,intensity
+Ideal step,Last dark pixel,0.421875,intensity
+Ideal step,First bright pixel,0.578125,intensity
+Gaussian step,Overshoot,2.22044604925031e-16,intensity
+Gaussian step,Undershoot,2.22044604925031e-16,intensity
+Gaussian step,Last dark pixel,0.451042416511113,intensity
+Gaussian step,First bright pixel,0.548957583488887,intensity
+Gaussian HP,DC gain,0,gain
+Gaussian HP,Mask complement max error,0,gain
+Gaussian HP,Maximum imaginary residual,0,intensity
+Gaussian HP,Raw mean,-3.61400724161835e-20,intensity
+Gaussian HP,Raw minimum,-0.414149274521158,intensity
+Gaussian HP,Raw maximum,0.482612929865649,intensity
+Gaussian HP,Complement reconstruction max error,5.55111512312578e-16,intensity
+Gaussian HP,Complement reconstruction RMSE,1.12170019028962e-16,intensity
+Teacher spatial minus FFT,Max absolute difference,0.293405760434158,intensity
+Teacher spatial minus FFT,RMSE,0.0279062978800996,intensity
+Teacher spatial minus FFT,Mean signed difference,-7.07041896227532e-07,intensity
+Teacher spatial minus FFT,Mean absolute difference,0.0157446349500485,intensity
+Teacher spatial minus FFT,Difference sample SD,0.0279063688407989,intensity
+Teacher spatial minus FFT,Spatial mean,0.320232148063036,intensity
+Teacher spatial minus FFT,FFT mean,0.320232855104933,intensity
+Teacher spatial minus FFT,Spatial gradient energy,0.000549258689809745,intensity^2/px^2
+Teacher spatial minus FFT,FFT gradient energy,0.000198727913269827,intensity^2/px^2
+Teacher spatial minus FFT,Gradient energy difference,0.000350530776539919,intensity^2/px^2
+Matched circular,Max absolute difference,5.55111512312578e-16,intensity
+Matched circular,RMSE,1.18549167330668e-16,intensity
+Matched circular,Mean signed difference,7.95700280137927e-17,intensity
+Matched circular,Mean absolute difference,9.60154550290507e-17,intensity
+Matched circular,Difference sample SD,8.78780689115598e-17,intensity
+Matched replicate,Max absolute difference,7.7715611723761e-16,intensity
+Matched replicate,RMSE,1.30119531806069e-16,intensity
+Matched replicate,Mean signed difference,-4.68340398404664e-17,intensity
+Matched replicate,Mean absolute difference,1.00507411920498e-16,intensity
+Matched replicate,Difference sample SD,1.21399094847019e-16,intensity
