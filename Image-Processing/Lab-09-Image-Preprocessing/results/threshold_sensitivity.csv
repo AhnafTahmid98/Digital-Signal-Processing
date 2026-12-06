@@ -1,0 +1,23 @@
+Image,Setting,Count,Cutoff,Prediction
+studded_tire.jpg,Primary,37,10,STUDDED TIRE
+studded_tire.jpg,Bright .34,34,10,STUDDED TIRE
+studded_tire.jpg,Bright .50,40,10,STUDDED TIRE
+studded_tire.jpg,Circ .45,40,10,STUDDED TIRE
+studded_tire.jpg,Circ .75,33,10,STUDDED TIRE
+studded_tire.jpg,Min 3,40,10,STUDDED TIRE
+studded_tire.jpg,Min 6,36,10,STUDDED TIRE
+studded_tire.jpg,Max 80,37,10,STUDDED TIRE
+studded_tire.jpg,Max 160,37,10,STUDDED TIRE
+studded_tire.jpg,Count >6,37,6,STUDDED TIRE
+studded_tire.jpg,Count >14,37,14,STUDDED TIRE
+summer_tire.jpg,Primary,0,10,NON-STUDDED TIRE
+summer_tire.jpg,Bright .34,2,10,NON-STUDDED TIRE
+summer_tire.jpg,Bright .50,2,10,NON-STUDDED TIRE
+summer_tire.jpg,Circ .45,0,10,NON-STUDDED TIRE
+summer_tire.jpg,Circ .75,0,10,NON-STUDDED TIRE
+summer_tire.jpg,Min 3,2,10,NON-STUDDED TIRE
+summer_tire.jpg,Min 6,0,10,NON-STUDDED TIRE
+summer_tire.jpg,Max 80,0,10,NON-STUDDED TIRE
+summer_tire.jpg,Max 160,0,10,NON-STUDDED TIRE
+summer_tire.jpg,Count >6,0,6,NON-STUDDED TIRE
+summer_tire.jpg,Count >14,0,14,NON-STUDDED TIRE
