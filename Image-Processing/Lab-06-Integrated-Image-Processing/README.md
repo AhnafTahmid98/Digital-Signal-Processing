@@ -4,7 +4,7 @@
 
 How much of a drone workbench can an edge detector recover from a single photograph? The controller sits beside a dark laptop on a light bench. Its silhouette is a strong intensity boundary, while its buttons, the laptop keys, and the small hardware behind the controller occupy fewer pixels. This project tests how the same preprocessing affects features at those different scales.
 
-Ahnaf Tahmid supplied the original photograph, `drone.jpeg`, and approved public sharing of the photograph and derived figures. The lab copy has the same decoded pixels as the original with ancillary metadata removed. The scene shows a drone workbench photographed from outside the aircraft. [Input photograph](input/robot_vision.jpg) · [Source credit](input/source.txt)
+Min Set Ko took the original photograph, `drone.jpeg`, and approved public sharing of the photograph and derived figures. The lab copy has the same decoded pixels as the original with ancillary metadata removed. The scene shows a drone workbench photographed from outside the aircraft. [Input photograph](input/done_work.jpg) · [Source credit](input/source.txt)
 
 ## Pipeline
 

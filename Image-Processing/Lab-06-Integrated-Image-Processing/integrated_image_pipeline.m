@@ -1,12 +1,12 @@
 %% 1. Load and inspect the selected photograph
 labDir = fileparts(mfilename('fullpath'));
 inputDir = fullfile(labDir,'input');
-candidates = dir(fullfile(inputDir,'robot_vision.*'));
+candidates = dir(fullfile(inputDir,'done_work.*'));
 [~,~,extensions] = cellfun(@fileparts,{candidates.name},'UniformOutput',false);
 supported = ismember(lower(string(extensions)),[".jpg",".jpeg",".png",".tif",".tiff",".bmp"]);
 candidates = candidates(supported & ~[candidates.isdir]);
 assert(numel(candidates)==1,'Lab06:Input', ...
-    'Place one approved robot_vision photograph (JPG, PNG, BMP or TIFF) in %s.',inputDir);
+    'Place one approved done_work photograph (JPG, PNG, BMP or TIFF) in %s.',inputDir);
 filename = candidates(1).name;
 creditFile = fullfile(inputDir,'source.txt');
 assert(isfile(creditFile),'Add the actual image source or credit line to input/source.txt.');
