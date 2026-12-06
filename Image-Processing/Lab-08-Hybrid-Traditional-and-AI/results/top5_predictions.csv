@@ -1,0 +1,26 @@
+Method,Rank,Class,Score
+Original,1,bell pepper,0.41722697019577
+Original,2,cucumber,0.395498275756836
+Original,3,Granny Smith,0.0566200762987137
+Original,4,lemon,0.0286408383399248
+Original,5,maraca,0.0204053036868572
+Cluster 2,1,sea slug,0.328420609235764
+Cluster 2,2,piggy bank,0.249682024121284
+Cluster 2,3,jack-o'-lantern,0.234892547130585
+Cluster 2,4,flatworm,0.115542493760586
+Cluster 2,5,anemone fish,0.0284992344677448
+Cluster 1,1,ladybug,0.189021319150925
+Cluster 1,2,fig,0.0888951495289803
+Cluster 1,3,lemon,0.0607038401067257
+Cluster 1,4,banana,0.0603121444582939
+Cluster 1,5,hair slide,0.0553016327321529
+Cluster 2 crop,1,piggy bank,0.632865369319916
+Cluster 2 crop,2,sea slug,0.189194276928902
+Cluster 2 crop,3,jack-o'-lantern,0.0363249182701111
+Cluster 2 crop,4,ocarina,0.0284803938120604
+Cluster 2 crop,5,candle,0.0232647564262152
+Cluster 2 gray,1,bell pepper,0.274639099836349
+Cluster 2 gray,2,hair slide,0.16944245994091
+Cluster 2 gray,3,whistle,0.139036774635315
+Cluster 2 gray,4,hip,0.134460479021072
+Cluster 2 gray,5,pencil sharpener,0.038207083940506
