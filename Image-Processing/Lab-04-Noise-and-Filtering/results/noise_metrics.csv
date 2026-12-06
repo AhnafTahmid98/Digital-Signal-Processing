@@ -1,0 +1,117 @@
+Experiment,Method,Metric,Value,Unit
+Reference,Clean,Rows,384,px
+Reference,Clean,Columns,512,px
+Reference,Clean,Pixel count,196608,px
+Reference,Clean,Minimum,0.0313725490196078,intensity
+Reference,Clean,Maximum,1,intensity
+Reference,Clean,Mean,0.320232855104933,intensity
+Reference,Clean,Sample SD,0.182645623374343,intensity
+Setup,Twister,Random seed,42,seed
+Setup,Gaussian,Requested mean,0,intensity
+Setup,Gaussian,Requested variance,0.01,intensity^2
+Setup,Gaussian,Nominal SD,0.1,intensity
+Setup,Salt and pepper,Requested density,5,percent
+Noise residual,Gaussian,Mean,0.000542071224616444,intensity
+Noise residual,Gaussian,Population variance,0.00958852215384904,intensity^2
+Noise residual,Gaussian,Population SD,0.0979209995549935,intensity
+Noise residual,Gaussian,Minimum,-0.434606922232043,intensity
+Noise residual,Gaussian,Maximum,0.458399097238622,intensity
+Noise residual,Gaussian,Changed pixels,196441,px
+Noise residual,Gaussian,Changed percent,99.9150594075521,percent
+Noise residual,Gaussian,Changed to black,3833,px
+Noise residual,Gaussian,Changed to white,988,px
+Noise residual,Salt and pepper,Mean,0.0089382794947406,intensity
+Noise residual,Salt and pepper,Population variance,0.0156849737217883,intensity^2
+Noise residual,Salt and pepper,Population SD,0.125239665129656,intensity
+Noise residual,Salt and pepper,Minimum,-1,intensity
+Noise residual,Salt and pepper,Maximum,0.968627450980392,intensity
+Noise residual,Salt and pepper,Changed pixels,9768,px
+Noise residual,Salt and pepper,Changed percent,4.96826171875,percent
+Noise residual,Salt and pepper,Changed to black,4874,px
+Noise residual,Salt and pepper,Changed to white,4894,px
+Kernel,Mean 3x3,Sum,1,gain
+Kernel,Gaussian 3x3,Sum,1,gain
+Median boundary,Gaussian,Changed border pixels,1785,px
+Median boundary,Gaussian,Border max difference,0.420969461418413,intensity
+Median boundary,Gaussian,Interior max difference,0,intensity
+Median boundary,Salt and pepper,Changed border pixels,1213,px
+Median boundary,Salt and pepper,Border max difference,0.4,intensity
+Median boundary,Salt and pepper,Interior max difference,0,intensity
+Gaussian,Noisy,MSE,0.0095888159950616,intensity^2
+Gaussian,Noisy,RMSE,0.0979224999428711,intensity
+Gaussian,Noisy,SNR,11.5148110896989,dB
+Gaussian,Noisy,PSNR,20.1823501520228,dB
+Gaussian,Noisy,MSE reduction,0,percent
+Gaussian,Noisy,SNR improvement,0,dB
+Gaussian,Noisy,PSNR improvement,0,dB
+Gaussian,Mean,MSE,0.00127054150840154,intensity^2
+Gaussian,Mean,RMSE,0.0356446560987975,intensity
+Gaussian,Mean,SNR,20.2925723581351,dB
+Gaussian,Mean,PSNR,28.9601114204591,dB
+Gaussian,Mean,MSE reduction,86.7497560798341,percent
+Gaussian,Mean,SNR improvement,8.77776126843626,dB
+Gaussian,Mean,PSNR improvement,8.77776126843626,dB
+Gaussian,Gaussian filter,MSE,0.00184029053408151,intensity^2
+Gaussian,Gaussian filter,RMSE,0.0428986076007312,intensity
+Gaussian,Gaussian filter,SNR,18.6835970152556,dB
+Gaussian,Gaussian filter,PSNR,27.3511360775795,dB
+Gaussian,Gaussian filter,MSE reduction,80.8079481864153,percent
+Gaussian,Gaussian filter,SNR improvement,7.16878592555673,dB
+Gaussian,Gaussian filter,PSNR improvement,7.16878592555673,dB
+Gaussian,Median (zero),MSE,0.00187259809419568,intensity^2
+Gaussian,Median (zero),RMSE,0.0432735264820847,intensity
+Gaussian,Median (zero),SNR,18.608015167141,dB
+Gaussian,Median (zero),PSNR,27.275554229465,dB
+Gaussian,Median (zero),MSE reduction,80.4710185787265,percent
+Gaussian,Median (zero),SNR improvement,7.09320407744216,dB
+Gaussian,Median (zero),PSNR improvement,7.09320407744216,dB
+Gaussian,Median (symmetric),MSE,0.00183628313425168,intensity^2
+Gaussian,Median (symmetric),RMSE,0.0428518743376725,intensity
+Gaussian,Median (symmetric),SNR,18.693064484041,dB
+Gaussian,Median (symmetric),PSNR,27.3606035463649,dB
+Gaussian,Median (symmetric),MSE reduction,80.8497406228528,percent
+Gaussian,Median (symmetric),SNR improvement,7.17825339434214,dB
+Gaussian,Median (symmetric),PSNR improvement,7.17825339434214,dB
+Salt and pepper,Noisy,MSE,0.0157648665621145,intensity^2
+Salt and pepper,Noisy,RMSE,0.125558219811028,intensity
+Salt and pepper,Noisy,SNR,9.35555794648326,dB
+Salt and pepper,Noisy,PSNR,18.0230970088072,dB
+Salt and pepper,Noisy,MSE reduction,0,percent
+Salt and pepper,Noisy,SNR improvement,0,dB
+Salt and pepper,Noisy,PSNR improvement,0,dB
+Salt and pepper,Mean,MSE,0.00211135959015205,intensity^2
+Salt and pepper,Mean,RMSE,0.0459495330787164,intensity
+Salt and pepper,Mean,SNR,18.0868388854172,dB
+Salt and pepper,Mean,PSNR,26.7543779477412,dB
+Salt and pepper,Mean,MSE reduction,86.6071838804777,percent
+Salt and pepper,Mean,SNR improvement,8.73128093893399,dB
+Salt and pepper,Mean,PSNR improvement,8.73128093893398,dB
+Salt and pepper,Gaussian filter,MSE,0.00310900029361182,intensity^2
+Salt and pepper,Gaussian filter,RMSE,0.0557584100706954,intensity
+Salt and pepper,Gaussian filter,SNR,16.4062533070994,dB
+Salt and pepper,Gaussian filter,PSNR,25.0737923694234,dB
+Salt and pepper,Gaussian filter,MSE reduction,80.2789304853157,percent
+Salt and pepper,Gaussian filter,SNR improvement,7.05069536061619,dB
+Salt and pepper,Gaussian filter,PSNR improvement,7.05069536061618,dB
+Salt and pepper,Median (zero),MSE,0.000124944041329256,intensity^2
+Salt and pepper,Median (zero),RMSE,0.0111778370595235,intensity
+Salt and pepper,Median (zero),SNR,30.3653054462591,dB
+Salt and pepper,Median (zero),PSNR,39.032844508583,dB
+Salt and pepper,Median (zero),MSE reduction,99.207452591895,percent
+Salt and pepper,Median (zero),SNR improvement,21.0097474997758,dB
+Salt and pepper,Median (zero),PSNR improvement,21.0097474997758,dB
+Salt and pepper,Median (symmetric),MSE,0.000118726480775623,intensity^2
+Salt and pepper,Median (symmetric),RMSE,0.0108961681693898,intensity
+Salt and pepper,Median (symmetric),SNR,30.5869849888966,dB
+Salt and pepper,Median (symmetric),PSNR,39.2545240512205,dB
+Salt and pepper,Median (symmetric),MSE reduction,99.2468919396949,percent
+Salt and pepper,Median (symmetric),SNR improvement,21.2314270424133,dB
+Salt and pepper,Median (symmetric),PSNR improvement,21.2314270424133,dB
+Edge crop: Gaussian,Noisy,Gradient vector RMSE,0.199773166952977,intensity/px
+Edge crop: Gaussian,Mean,Gradient vector RMSE,0.0543335412207772,intensity/px
+Edge crop: Gaussian,Gaussian filter,Gradient vector RMSE,0.0618923041481269,intensity/px
+Edge crop: Gaussian,Median (zero),Gradient vector RMSE,0.0678036550150238,intensity/px
+Edge crop: Salt and pepper,Noisy,Gradient vector RMSE,0.24048130456441,intensity/px
+Edge crop: Salt and pepper,Mean,Gradient vector RMSE,0.0599935968678487,intensity/px
+Edge crop: Salt and pepper,Gaussian filter,Gradient vector RMSE,0.0725705900833368,intensity/px
+Edge crop: Salt and pepper,Median (zero),Gradient vector RMSE,0.0289138779080402,intensity/px
