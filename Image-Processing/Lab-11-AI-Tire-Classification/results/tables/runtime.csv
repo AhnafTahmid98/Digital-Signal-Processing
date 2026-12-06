@@ -1,0 +1,3 @@
+classifier,environment,cpu,n_images,mean_ms,fps
+YOLO,Darwin,Apple M3,50,6.163131659850478,162.25517402369766
+Classical,Darwin,Apple M3,50,5.209596659988165,191.9534400197254

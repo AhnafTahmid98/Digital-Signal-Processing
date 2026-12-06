@@ -1,0 +1,91 @@
+{
+  "seed": 42,
+  "max_side": 512,
+  "hash_sha256": {
+    "archive": "515c217e75b927442622aa600725e2266dd355f0ba7c5597500c41a3a1b2cb89",
+    "model": "817a00f0e56cd51e7e554f6ff842874ae1e6ba3428d2d9a7a097a5409f6eb977"
+  },
+  "detector": {
+    "tophat_k": 11,
+    "min_thr": 40,
+    "min_area": 6,
+    "max_area": 400
+  },
+  "svm_C": 10,
+  "hog": {
+    "size": [
+      128,
+      128
+    ],
+    "orientations": 9,
+    "cell": [
+      16,
+      16
+    ],
+    "block": [
+      2,
+      2
+    ]
+  },
+  "conditions": [
+    "original",
+    "blur_L5",
+    "blur_L15",
+    "blur_L25",
+    "blur_L35",
+    "dark_g1.5_s5",
+    "dark_g2.5_s15",
+    "combined"
+  ],
+  "wiener_K": 0.01,
+  "blur_lengths": [
+    5,
+    15,
+    25,
+    35
+  ],
+  "lowlight_gamma_sigma": [
+    [
+      1.5,
+      5
+    ],
+    [
+      2.5,
+      15
+    ]
+  ],
+  "combined_L_gamma_sigma": [
+    15,
+    2,
+    10
+  ],
+  "restoration": "matched parameters; Wiener first on combined; inverse gamma, NLM h=5 windows 7/21, CLAHE clip=2 tile=8",
+  "challenge": "identity",
+  "challenge_selection": "highest unweighted mean validation accuracy on original, blur_L15, combined; grid order breaks ties",
+  "threshold": 0.4757678806781769,
+  "target_precision": 0.95,
+  "reliability": {
+    "min_accuracy": 0.85,
+    "min_precision": 0.95
+  },
+  "reliability_rule": "frozen YOLO threshold on unprocessed images",
+  "bootstrap": {
+    "n": 1000,
+    "alpha": 0.05,
+    "seed": 42
+  },
+  "primary_comparisons": [
+    "YOLO CLAHE minus raw",
+    "YOLO matched restoration minus raw",
+    "raw YOLO minus raw Classical"
+  ],
+  "mapping": {
+    "0": "nst",
+    "1": "st"
+  },
+  "device": "cpu",
+  "input_shape": [
+    224,
+    224
+  ]
+}

@@ -1,0 +1,10 @@
+pipeline,condition,accuracy
+identity,original,0.9868421052631579
+identity,blur_L15,0.7236842105263158
+identity,combined,0.618421052631579
+clahe,original,0.868421052631579
+clahe,blur_L15,0.6710526315789473
+clahe,combined,0.5789473684210527
+mild_gamma,original,0.9605263157894737
+mild_gamma,blur_L15,0.7763157894736842
+mild_gamma,combined,0.5921052631578947

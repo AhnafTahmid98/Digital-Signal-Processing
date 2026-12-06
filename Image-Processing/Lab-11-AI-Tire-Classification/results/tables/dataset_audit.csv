@@ -1,0 +1,7 @@
+split,label,images,min_width,max_width,min_height,max_height,modes,formats
+train,nst,175,152,960,223,960,RGB,.jpg
+train,st,175,153,1200,183,960,RGB,.jpg
+val,nst,38,194,960,225,960,RGB,.jpg
+val,st,38,180,720,194,960,RGB,.jpg
+test,nst,37,165,960,240,960,RGB,.jpg
+test,st,37,112,738,145,960,RGB,.jpg
