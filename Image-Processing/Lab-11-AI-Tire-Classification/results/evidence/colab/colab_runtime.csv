@@ -1,0 +1,3 @@
+classifier,environment,cpu,n_images,mean_ms,fps
+YOLO,Google Colab,Intel(R) Xeon(R) CPU @ 2.20GHz,50,18.72362887999998,53.4084501679143
+Classical,Google Colab,Intel(R) Xeon(R) CPU @ 2.20GHz,50,9.395386480000525,106.43521712796472

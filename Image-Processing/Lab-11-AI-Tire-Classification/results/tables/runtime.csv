@@ -1,3 +1,5 @@
 classifier,environment,cpu,n_images,mean_ms,fps
 YOLO,Darwin,Apple M3,50,6.163131659850478,162.25517402369766
 Classical,Darwin,Apple M3,50,5.209596659988165,191.9534400197254
+YOLO,Google Colab,Intel(R) Xeon(R) CPU @ 2.20GHz,50,18.72362887999998,53.4084501679143
+Classical,Google Colab,Intel(R) Xeon(R) CPU @ 2.20GHz,50,9.395386480000525,106.43521712796472

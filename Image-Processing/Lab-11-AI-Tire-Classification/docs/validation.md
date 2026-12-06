@@ -16,8 +16,8 @@ The project copies and Desktop originals were compared after execution, includin
 - The scoped notebook writes all 2,100 validation and test derivatives as lossless PNGs. Counts are 600 motion-blurred, 300 low-light, 150 combined and 1,050 restored. The source filename, including its original extension, is retained before the new PNG suffix.
 - The 46 classifier/condition/preprocessing combinations each contained the same ordered 74 test identifiers. Accuracy, precision, recall, F1 and all four confusion counts were independently reconstructed from the 3,404 saved decisions. The default YOLO decision uses the highest-probability class. The separate referral experiment thresholds the saved positive-class score.
 - Both individual accuracy and paired difference intervals were independently recalculated with 1,000 resamples. All eight held-out threshold confusion matrices were recomputed from per-image scores. All non-timing CSVs and frozen choices were compared across local executions. Timing varies between runs.
-- The final notebook was checked against the nbformat schema, sequential code execution counts, embedded figures and absence of cell errors. All 18 exported PNGs were decoded and visually inspected. Report links were checked against files in the submission. The council memo contains 429 whitespace-delimited words. Both runs executed all 18 code cells.
-- The hosted Google Colab runtime was inaccessible from this session. Its CPU benchmark and hidden challenge accuracy remain unverified. Local and hosted timing use the same warmed single-image benchmark when run in their respective environments.
+- The final notebook was checked against the nbformat schema, sequential code execution counts, embedded figures and absence of cell errors. All 18 exported PNGs were decoded and visually inspected. Report links were checked against files in the submission. The original council memo contained 429 whitespace-delimited words; the finalized memo contains 457 and is included in both README and the primary notebook. Both original local runs executed all 18 code cells.
+- The user subsequently supplied an executed Google Colab notebook and runtime CSV on 6 December 2026. Their hosted CPU timing has now been verified and integrated as described below. Hidden challenge accuracy remains instructor-only and unverified.
 
 ## Execution protocol adjustments
 
@@ -29,19 +29,78 @@ The original helper definitions for CLAHE, condition construction, per-image see
 
 [Executed notebook](../studded_tire_checkpoint.ipynb) · [Frozen choices](../configs/frozen_experiment.json) · [Individual predictions](../results/tables/per_image_predictions.csv) · [Pinned local versions](../requirements.txt)
 
+## Verified Google Colab CPU execution
 
-## Supplementary Colab CPU benchmark (pending)
+On 6 December 2026 the user supplied Desktop `colab_runtime.csv` and `studded_tire_checkpoint.ipynb`. No duplicate-suffixed candidates were present. The originals were read only and hashed before and after integration. The [raw CSV](../results/evidence/colab/colab_runtime.csv) and [raw executed notebook](../results/evidence/colab/studded_tire_checkpoint_colab.ipynb) are archived byte-for-byte; their SHA-256 values are in the [environment record](../results/evidence/colab/environment.json).
 
-On 6 December 2026 the public notebook opened successfully in the connected browser, but connecting a hosted runtime displayed **Google sign-in required**. The user had a signed-in Chrome session; that session was not exposed to the available browser tools. No hosted CPU benchmark was executed during preparation, and no Colab latency or hardware values are claimed.
+The hosted execution is supported by the user's Colab provenance, `google.colab` detection in the unchanged setup, `/content` output paths, Linux x86_64 setup output, `Google Colab` runtime rows, and the model's printed `device cpu`. The recorded CPU is **Intel(R) Xeon(R) CPU @ 2.20GHz**; its exact SKU was not recorded. Both input SHA-256 assertions succeeded, as did the final archive/model integrity assertions. The model reports a classification task, `{0: 'nst', 1: 'st'}` mapping and `[224, 224]` input.
 
-The [standalone benchmark](../colab_cpu_benchmark.ipynb) is a supplementary execution path. Its `load_split` and `yolo_predict` definitions are copied verbatim from the completed notebook at commit `7656026`. It embeds the unchanged frozen configuration, the 74 ordered test image hashes, and the original baseline YOLO decisions for verification. The dataset ZIP and model hashes are checked before use and again after inference. Extraction checks official split counts, destination containment and symlinks. Only test images are decoded for inference.
+All 18 original code-cell sources match the primary notebook exactly. Their saved execution counts are consecutive from 7 to 24. The self-checks pass, the 500-image audit passes, all original figures and numerical displays are present, and no cell contains a saved error output. The raw notebook contains 46 cells and 20 embedded PNGs: the 42 original cells, four additional code cells and two extra charts. Those extra cells were executed later and are not in execution order; one chart is placed before `R` is defined. The download therefore records a successful core execution plus later interactive additions, not proof that its current complete cell order will run from an empty kernel. The primary notebook retains its clean original implementation, all 18 original M3 figure outputs and original code execution counts, and adds a clearly labeled appendix of genuine Colab output excerpts. It is the reproduction entry point; the raw download is provenance evidence. No original code output was relabeled as Colab, and no experiments were run during integration.
 
-The dependency cell creates an isolated Python 3.12 environment, using the original pinned inference package versions and CPU builds of PyTorch 2.10.0 and torchvision 0.25.0. It records exact installed versions. Host-level accelerator checks supplement the CPU device check because CPU-only PyTorch cannot detect an attached GPU. Effective input size is asserted as 224 × 224, vocabulary as `{0: "nst", 1: "st"}`, and inference as CPU FP32. The original OpenCV-one-thread/PyTorch-two-thread setup is preserved before model initialization; Ultralytics may override the latter, so the effective thread counts are recorded after warm-up rather than assumed.
+### Recorded software environment
 
-Five single-image warm-ups precede 74 independently timed calls to the existing `yolo_predict([im])`, in the original sorted test order. `time.perf_counter` includes Ultralytics preprocessing, forward inference, postprocessing, NumPy probabilities, probability validation and the class decision. File decoding, initial aspect-preserving maximum-side resize, model loading, initialization/warm-up, external restoration, capture and transfer are excluded. Loading and total warm-up times are recorded separately. Summary statistics are mean, median, sample standard deviation (`ddof=1`), linearly interpolated 95th percentile, minimum, maximum and `1000 / mean_ms` classifier-only FPS.
+| Package / interpreter | Original MacBook run | Colab executed setup output |
+| --- | --- | --- |
+| Python | 3.12.13 | 3.13.18 |
+| NumPy | 1.26.4 | 2.4.6 |
+| pandas | 2.3.3 | 2.2.3 |
+| OpenCV package | 4.11.0.86 | 5.1.0.95 |
+| matplotlib | 3.10.9 | 3.10.0 |
+| scikit-image | 0.26.0 | 0.25.2 |
+| scikit-learn | 1.8.0 | 1.6.1 |
+| Ultralytics | 8.4.228 | 8.4.228 |
+| PyTorch | 2.10.0 | 2.14.1+cpu |
+| torchvision | 0.25.0 | 0.29.1+cpu |
+| Pillow | 12.3.0 | 11.3.0 |
 
-The required `colab_cpu_benchmark.csv`, individual samples in `colab_cpu_benchmark_per_image.csv`, and provenance in `colab_cpu_benchmark_environment.json` support subsequent validation. The latter two and summary are bundled in `colab_cpu_benchmark_evidence.zip`; the executed notebook must also be downloaded to preserve visible outputs. These files are generated only after successful runtime, integrity and baseline-decision checks. No measurement CSV is included before actual execution.
+The raw notebook's top-level `language_info.version` remains 3.12.13, inherited from the earlier notebook. The executed setup explicitly prints 3.13.18 and is the source for the actual Colab interpreter version. The environment JSON preserves the other printed package versions. The local requirements and lockfile remain unchanged; they are not presented as the installed Colab environment.
 
-Preparation checks validated the notebook schema and all code-cell syntax, exact helper-function equivalence, the frozen configuration, archive rejection on a bad hash, extraction and all 74 test image hashes/order/class counts. Two local smoke predictions (one per class) matched the saved scores within `1e-5`, with the expected model mapping, FP32 CPU execution and 224 × 224 input. Deterministic tests checked single-image timing and summary statistics, plus rejection of GPU/TPU allocations independently of PyTorch. A Linux/Python 3.12 dependency-resolution dry run succeeded with the pinned CPU PyTorch wheels; this verifies resolution, not hosted installation. **These local checks are not hosted measurements.** Hosted installation, upload widgets, full execution and downloads remain unverified until the user runs the notebook.
+### Runtime protocol and comparison
 
-No fitted SVM artifact was saved, so the optional classical Colab comparison is omitted to avoid prohibited retraining. The existing MacBook timings used 50 validation images; this supplementary run uses all 74 test images and a different warm-up protocol. Any future comparison must note those differences. Neither desktop nor hosted CPU measurements establish performance on a Raspberry Pi, Jetson, or another embedded roadside device. The original runtime CSV, classification results, frozen parameters, main executed notebook and 429-word engineering memo remain unchanged while Colab evidence is pending.
+Both accepted runs used the original `ms_per_image` helper and the same first **50 sorted validation images** (38 non-studded, 12 studded). Each classifier receives one **two-image warm-up call** outside the timer, followed by 50 **single-image** predictions. The timer wraps the whole loop with `time.perf_counter`; elapsed time divided by 50 is mean latency. This is single-image latency rather than batch throughput. The same 74 test images still underpin classification evaluation; they were not the timed sample.
+
+| Classifier | Execution environment | CPU | Images measured | Mean ms/image | Median ms/image | Approx. FPS |
+| --- | --- | --- | ---: | ---: | --- | ---: |
+| YOLO11n | MacBook Air / macOS | Apple M3 | 50 validation | 6.163 | Not recorded | 162.255 |
+| HOG + blobs + SVM | MacBook Air / macOS | Apple M3 | 50 validation | 5.210 | Not recorded | 191.953 |
+| YOLO11n | Google Colab / Linux | Intel Xeon @ 2.20 GHz | 50 validation | 18.724 | Not recorded | 53.408 |
+| HOG + blobs + SVM | Google Colab / Linux | Intel Xeon @ 2.20 GHz | 50 validation | 9.395 | Not recorded | 106.435 |
+
+
+The full-precision Colab CSV matches both runtime displays (executions 16 and 23) to their six displayed decimal places. FPS is independently checked as `1000 / mean_ms`. The combined runtime CSV appends two Colab rows while retaining both original M3 rows byte-for-byte. Colab mean latency is 3.04× the M3 mean for YOLO and 1.80× for classical processing; those ratios combine hardware and software differences.
+
+YOLO timing includes its original wrapper, Ultralytics preprocessing, forward inference, probability conversion/validation and class decision. Classical timing includes HOG/blob features, scaling and SVM decision. Both include loop overhead and exclude file reads, initial 512-pixel working resize, model loading, warm-up, external restoration, capture and transfer. Loading is outside the timer but its duration was not recorded. The setup requests one OpenCV and two PyTorch threads; effective counts after library initialization are not printed and are not assumed. Per-image timing samples, median, sample standard deviation, p95, minimum and maximum are unavailable and cannot be reconstructed from the mean. Neither these desktop nor hosted measurements establish performance on roadside embedded hardware.
+
+The optional `colab_cpu_benchmark.ipynb` remains an **unexecuted extended protocol** for 74 test images and latency distributions. It was prepared before the user supplied the full-study run and is not the source of the accepted measurements. The required hosted mean CPU benchmark is complete; optional distribution measurements are not represented as completed.
+
+## Colab classification and numerical comparison
+
+The primary frozen configuration and all original classification tables remain unchanged. The downloaded full notebook independently ran the existing training/validation workflow, rather than the optional frozen-only timing notebook. No new training, tuning, inference or parameter selection was performed during this integration. The following differences are reported separately instead of replacing the primary study.
+
+- Original-image baseline confusion counts agree: YOLO TN=30, FP=7, FN=0, TP=37; classical TN=25, FP=12, FN=11, TP=26. Their displayed accuracy, precision, recall and F1 agree with the original report.
+- All 23 YOLO robustness rows and 21 of 23 classical rows agree in aggregate metrics and intervals at the three-decimal display precision. Two classical rows differ as shown below. [Extracted displayed table](../results/evidence/colab/robustness_displayed.csv) contains **rounded notebook output**, not a full-precision export.
+- All 23 paired bootstrap comparison rows agree at displayed precision. All nine operating-point rows agree in confusion counts and displayed metrics. This does not prove that the local threshold applied to Colab scores would give identical decisions: the raw full-score data were not supplied.
+- Detector selection (kernel 11, floor 40, area 6–400), SVM C=10, HOG settings, Wiener K=0.01 and the identity bonus winner agree. The complete printed Colab configuration differs from the original only in its validation-selected threshold: **0.47576838731765747** versus the retained **0.4757678806781769** (difference approximately 5.07e-7). The Colab value is recorded as evidence and is not adopted.
+- Small component-count, YOLO confidence and restoration-quality differences are also visible. For example, the non-studded validation mean candidate count changes from 196.000000 to 196.026316, and the confidence for `test/nst/34.jpg` is displayed as 0.805399 instead of the primary 0.8053996. Shared source and matching input hashes with different library versions/architecture make environment sensitivity a plausible explanation; no controlled package-by-package causal test was performed.
+- The Colab per-image prediction CSV was not among the supplied files. It is therefore impossible to establish bitwise equality of all 3,404 predictions/scores or identify the changed individual decisions from aggregate displays alone. The 3,404 **original** records are preserved and independently checked against all 46 primary metric rows.
+
+| Classical condition / preprocessing | Primary correct | Colab correct | Primary TN / FP | Colab TN / FP | TP / FN in both |
+| --- | ---: | ---: | --- | --- | --- |
+| blur_L15 / clahe | 44/74 | 45/74 | 35 / 2 | 36 / 1 | 9 / 28 |
+| combined / restore | 44/74 | 45/74 | 12 / 25 | 13 / 24 | 32 / 5 |
+
+## Final assignment audit
+
+| Section | Verified submission evidence |
+| --- | --- |
+| Part 0 — Setup and data audit | 500 inventory entries and original image hashes; official 350/76/74 split; 37+37 test classes; original near-duplicate/leakage caveat retained; both supplied input hashes match. |
+| Part 1 — Classical image processing | Toolbox, detector selection, counts and overlays remain visible; fixed detector parameters preserved. |
+| Part 2 — Classical classifier | Training/validation source and selected C=10 preserved; 1,768 features, original baseline metrics and confusion figure retained. |
+| Part 3 — YOLO baseline | Original weights/class mapping/CPU 224 input verified; baseline confusion counts and confident-error outputs retained; actual Colab timing evidence added. |
+| Part 4 — Degradation simulation | All original conditions, seed handling and BGR maximum-side-512 preparation unchanged; degradation grid and quality tables remain present. |
+| Part 5 — Restoration | Wiener validation search, K=0.01, matched/mismatched kernels and low-light restoration source/results preserved. |
+| Part 6 — Robustness experiment | All 46 primary rows and 3,404 original prediction records preserved; recomputed metrics/intervals agree; 74 identical ordered IDs in each group; Colab discrepancies documented separately. |
+| Part 7 — Engineering recommendation | Actual local/hosted CPU comparison, fixed referral threshold, reliability criteria, hardware limits and identical 457-word memo in README and notebook. |
+| Bonus challenge | Original identity pipeline unchanged; validation comparison/tie-break and 47/76 combined validation result retained; hidden-set evaluation belongs to the instructor. |
+
+The final notebook passes nbformat validation, has no saved error outputs and retains all original code cells and their outputs unchanged. All 18 original exported figures and embedded PNGs decode successfully; README image/file links resolve. The original prediction, metrics and frozen-configuration files are checked against the pre-integration SHA-256 snapshot. Desktop originals remain unchanged. The dataset ZIP, model and all 500 image-inventory hashes are reverified. No new split changes, test-based tuning or additional leakage were introduced; existing cross-split duplicate limitations remain documented. The staged content includes only intended Lab 11 files, with no dataset/model uploads or credential material. The raw evidence notebook is the only full additional notebook execution artifact; its output provenance is explicitly distinguished from the primary M3 run.
