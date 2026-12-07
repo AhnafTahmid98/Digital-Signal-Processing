@@ -1,0 +1,3 @@
+method,accuracy,macro_f1,correct,incorrect
+MFCC + SVM,0.875,0.8666666666666667,7,1
+YAMNet + logistic regression,0.875,0.8666666666666667,7,1

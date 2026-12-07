@@ -1,0 +1,9 @@
+file,label,group,split,mfcc_svm,yamnet_logistic
+classification/5-203128-A-0.wav,dog,freesound_203128,test,dog,dog
+classification/5-208030-A-0.wav,dog,freesound_208030,test,dog,dog
+classification/5-181766-A-10.wav,rain,freesound_181766,test,rain,rain
+classification/5-188655-A-10.wav,rain,freesound_188655,test,rain,rain
+classification/5-186924-A-12.wav,crackling_fire,freesound_186924,test,crackling_fire,rain
+classification/5-189212-A-12.wav,crackling_fire,freesound_189212,test,crackling_fire,crackling_fire
+classification/5-201194-A-38.wav,clock_tick,freesound_201194,test,clock_tick,clock_tick
+classification/5-208624-A-38.wav,clock_tick,freesound_208624,test,dog,clock_tick

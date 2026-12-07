@@ -1,0 +1,9 @@
+method,label,precision,recall,f1-score,support
+MFCC + SVM,clock_tick,1.0,0.5,0.6666666666666666,2.0
+MFCC + SVM,crackling_fire,1.0,1.0,1.0,2.0
+MFCC + SVM,dog,0.6666666666666666,1.0,0.8,2.0
+MFCC + SVM,rain,1.0,1.0,1.0,2.0
+YAMNet + logistic regression,clock_tick,1.0,1.0,1.0,2.0
+YAMNet + logistic regression,crackling_fire,1.0,0.5,0.6666666666666666,2.0
+YAMNet + logistic regression,dog,1.0,1.0,1.0,2.0
+YAMNet + logistic regression,rain,0.6666666666666666,1.0,0.8,2.0
